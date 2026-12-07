@@ -1,0 +1,13 @@
+# derlenmis test programlari
+test/host_sim
+test/firmware_sim
+# SD kart kayitlari ve uretilen grafikler
+FLT*.CSV
+ucus*.png
+# editor / isletim sistemi
+.vscode/
+.DS_Store
+__pycache__/
+*.pyc
+build/
+.pio/
